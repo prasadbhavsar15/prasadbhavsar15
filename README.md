@@ -18,7 +18,7 @@ I build backend-driven web applications using Java, Spring Boot, and SQL. Focuse
 - **Tools:** IntelliJ IDEA, Eclipse, VS Code, Git & GitHub
 
 ### 🌟 Featured Projects
-- **[Movie Booking System](https://github.com)** — Console/web-based ticket booking application built with Core Java, JDBC, and Oracle Database.
+- **[SmartBank-Console-App](https://github.com)** — Console/web-based banking application built with Core Java, JDBC, and Oracle Database.
 - **[Student Management System](https://github.com)** — CRUD application for managing student records using Java, JDBC, and SQL.
 
 ### 🤝 Connect With Me
