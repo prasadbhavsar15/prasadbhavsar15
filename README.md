@@ -1,6 +1,6 @@
 # Hi, I'm Prasad Bhavsar! 👋
 
-### Java Full Stack Developer | Computer Engineering Graduate (2026)
+### Java Full-Stack Developer | Computer Engineering Graduate (2026)
 
 I build backend-driven applications using Java, SQL, JDBC, and modern web technologies. I enjoy writing maintainable code and turning real-world problems into practical projects.
 
