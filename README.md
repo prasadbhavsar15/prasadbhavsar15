@@ -1,4 +1,4 @@
-# Hi, I'm Prasad Bhavsar! <img src="https://githubusercontent.com" width="30px" alt="Waving hand" />
+# Hi, I'm Prasad Bhavsar! <img src="https://githubusercontent.com" width="32px" alt="Waving hand" />
 
 ### Java Full-Stack Developer | Computer Engineering Graduate (2026)
 
