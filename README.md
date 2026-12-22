@@ -24,10 +24,10 @@ I build backend-driven applications using Java, SQL, JDBC, and modern web techno
 ### 🌟 Featured Projects
 
 - **[SmartBank Console App](https://github.com/prasadbhavsar15/SmartBank-Console-App)** — Console-based banking system with customer/admin portals, JDBC transaction management, Oracle Database integration, account operations, and transaction history.
-- **[Student Management System](https://github.com/prasadbhavsar15/Student-Management-System)** — Java and JDBC CRUD application for managing student records with an Oracle/MySQL database.
-- **[Movie Booking System](https://github.com/prasadbhavsar15/MovieBookingSystem)** — Java JDBC application for browsing and booking movies.
-- **[Advanced Java](https://github.com/prasadbhavsar15/Advanced-Java)** — Practical examples covering JDBC, Servlets, JSP, Hibernate, and enterprise Java technologies.
-- **[Front-End Projects](https://github.com/prasadbhavsar15/Front-end-projects)** — Responsive UI projects built with HTML, CSS, JavaScript, and Bootstrap.
+- **[Student Management System](https://github.com/prasadbhavsar15/Student-Management-System)** — Java and JDBC CRUD application for managing student records with Oracle Database.
+- **[Movie Booking System](https://github.com/prasadbhavsar15/MovieBookingSystem)** — Java JDBC application for movie listings, seat availability, and bookings.
+- **[Advanced Java](https://github.com/prasadbhavsar15/Advanced-Java)** — Practice examples covering JDBC, Servlets, and JSP.
+- **[Front-End Projects](https://github.com/prasadbhavsar15/Front-end-projects)** — Static UI and form exercises built with HTML, CSS, and Bootstrap.
 
 ### 📊 Learning Repositories
 
