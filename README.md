@@ -1,4 +1,4 @@
-# Hi, I'm Prasad Bhavsar! 👋
+# Hi, I'm Prasad Bhavsar! <img src="https://githubusercontent.com" width="30px" alt="Waving hand" />
 
 ### Java Full-Stack Developer | Computer Engineering Graduate (2026)
 
@@ -28,12 +28,6 @@ I build backend-driven applications using Java, SQL, JDBC, and modern web techno
 - **[Movie Booking System](https://github.com/prasadbhavsar15/MovieBookingSystem)** — Java JDBC application for movie listings, seat availability, and bookings.
 - **[Advanced Java](https://github.com/prasadbhavsar15/Advanced-Java)** — Practice examples covering JDBC, Servlets, and JSP.
 - **[Front-End Projects](https://github.com/prasadbhavsar15/Front-end-projects)** — Static UI and form exercises built with HTML, CSS, and Bootstrap.
-
-### 📊 Learning Repositories
-
-- [Core Java](https://github.com/prasadbhavsar15/Core-Java)
-- [Python](https://github.com/prasadbhavsar15/Python)
-- [PHP](https://github.com/prasadbhavsar15/PHP)
 
 ### 🤝 Connect With Me
 
